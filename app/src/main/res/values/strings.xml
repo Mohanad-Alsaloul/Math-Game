@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SimpleGame</string>
+    <string name="app_mathgame">Math Game</string>
+    <string name="language">Language:</string>
+    <string name="level">Level:</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="settings_saved">Settings Saved Successfully</string>
+</resources>
